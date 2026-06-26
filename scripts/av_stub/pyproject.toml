@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "av"
+version = "15.0.0"
+description = "TypeCore stub for PyAV — satisfies faster-whisper's import av without bundling GPL FFmpeg (libx264/libx265). Media is decoded via a bundled LGPL ffmpeg.exe (core.audio_decode)."
+
+[tool.setuptools]
+packages = ["av"]

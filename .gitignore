@@ -1,0 +1,44 @@
+# Python env / caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+scripts/av_stub/build/
+scripts/av_stub/*.egg-info/
+scripts/_license_cache/
+
+# Builds & packaged onedir trees (~30 GB total)
+build/
+build-min/
+dist/
+dist-fix/
+dist-next/
+release/
+release-min/
+*.spec.bak
+
+# Model weights & bundled binaries (fetched by scripts at build time)
+models/
+bin/
+*.onnx
+*.bin
+*.pt
+*.pth
+
+# Archives
+*.rar
+*.zip
+*.7z
+
+# Local runtime config / logs (contain local paths)
+typecore.json
+typecore.log
+*.log
+model_download.log
+selftest_out.txt
+
+# IDE
+.vs/
+.vscode/
+.idea/
